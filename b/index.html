@@ -44,4 +44,22 @@ document.querySelectorAll('button.c').forEach(function(b){
   });
 });
 </script>
-</div></body></html>
+</div>  <!-- Visitor Tracker -->
+  <script>
+    // background ping — skipped on JC's own browsers.
+    // Visit any page with ?me to mark this browser as hers; ?notme to undo.
+    var skipTrack = false;
+    try {
+      var q = window.location.search;
+      if (/[?&]me(=|&|$)/.test(q)) localStorage.setItem('jcs-owner', '1');
+      if (/[?&]notme(=|&|$)/.test(q)) localStorage.removeItem('jcs-owner');
+      skipTrack = localStorage.getItem('jcs-owner') === '1';
+    } catch (e) {}
+    if (!skipTrack) fetch('https://n8n.srv1257557.hstgr.cloud/webhook/website-tracker', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ page: window.location.pathname || 'homepage' }),
+      keepalive: true
+    }).catch(() => {});
+  </script>
+</body></html>
