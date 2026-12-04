@@ -32,7 +32,7 @@
    </noscript>
   <link href="assets/css/enhancements.css?v=1.6" rel="stylesheet"/>
  </head>
- <body class="page-template"><style>body{padding-bottom:3.6rem}@media(min-width:700px){body{padding-bottom:3.2rem}}#freebar{position:fixed;left:0;right:0;bottom:0;z-index:200;display:block;background:#8f2d3b;color:#fff;text-decoration:none;text-align:center;padding:.7rem 3.5rem .7rem 1rem;font-family:-apple-system,Segoe UI,Roboto,sans-serif;font-size:.88rem;line-height:1.35;box-shadow:0 -4px 14px rgba(0,0,0,.16)}#freebar u{text-decoration:underline;white-space:nowrap}</style><a id="freebar" href="#free-now"><strong>Santa Cowboy is FREE</strong> on Amazon &middot; Dec 5&ndash;9 <u>Get your copy &rarr;</u></a>
+ <body class="page-template"><style>body{padding-bottom:3.6rem}@media(min-width:700px){body{padding-bottom:3.2rem}}#freebar{position:fixed;left:0;right:0;bottom:0;z-index:200;display:block;background:#8f2d3b;color:#fff;text-decoration:none;text-align:center;padding:.7rem 3.5rem .7rem 1rem;font-family:-apple-system,Segoe UI,Roboto,sans-serif;font-size:.88rem;line-height:1.35;box-shadow:0 -4px 14px rgba(0,0,0,.16)}#freebar u{text-decoration:underline;white-space:nowrap}</style><a id="freebar" href="https://amzn.to/47NBHhl" rel="noopener" target="_blank"><strong>Santa Cowboy is FREE</strong> on Amazon &middot; Dec 5&ndash;9 <u>Download it free &rarr;</u></a>
   <header class="top js-header">
    <a class="logo" href="https://jcsavoy.com/">
     JC Savoy website
@@ -853,5 +853,5 @@
       keepalive: true
     }).catch(() => {});
   </script>
- <script>(function(){var start=Date.UTC(2026,11,5,8),end=Date.UTC(2026,11,10,8),now=Date.now();var sec=document.getElementById("free-now"),bar=document.getElementById("freebar"),when=document.getElementById("free-when"),btn=document.getElementById("free-btn");if(now<start){if(when)when.innerHTML="Free from Saturday, December 5 &ndash; 9";if(btn)btn.textContent="See it on Amazon";if(bar)bar.innerHTML="<strong>Santa Cowboy is FREE</strong> Dec 5&ndash;9 &middot; starts Saturday "+"<u>See the book &rarr;</u>";}else if(now>end){if(sec)sec.style.display="none";if(bar)bar.style.display="none";document.body.style.paddingBottom="0";}})();</script></body>
+ <script>(function(){var start=Date.UTC(2026,11,5,8),end=Date.UTC(2026,11,10,8),now=Date.now();var sec=document.getElementById("free-now"),bar=document.getElementById("freebar"),when=document.getElementById("free-when"),btn=document.getElementById("free-btn");if(now<start){if(when)when.innerHTML="Free from Saturday, December 5 &ndash; 9";if(btn)btn.textContent="See it on Amazon";if(bar){bar.setAttribute("href","#free-now");bar.removeAttribute("target");bar.innerHTML="<strong>Santa Cowboy is FREE</strong> Dec 5&ndash;9 &middot; starts Saturday "+"<u>See the book &rarr;</u>";}}else if(now>end){if(sec)sec.style.display="none";if(bar)bar.style.display="none";document.body.style.paddingBottom="0";}})();</script></body>
 </html>
