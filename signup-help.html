@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en-us">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>Let's Try That Again - JC Savoy</title>
+  <link href="assets/css/style.css" rel="stylesheet"/>
+  <link href="assets/css/premium.css" rel="stylesheet"/>
+  <style>
+    .message-hero {
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    .message-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      color: var(--rose-deep);
+      margin-bottom: 1rem;
+    }
+    .message-hero p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin-bottom: 1.25rem;
+    }
+    .message-hero .reassure {
+      font-size: 1.05rem;
+      max-width: 600px;
+      opacity: 0.85;
+    }
+    .help-mail {
+      color: var(--rose-deep);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+    .btn-row { margin-top: 1.5rem; display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+  </style>
+ </head>
+ <body class="page-template">
+  <nav id="navbar" style="background-color: #f5f2eb; padding:10px 20px; border-radius:8px; margin-bottom:1rem;">
+    <div class="nav-inner">
+     <a class="nav-logo" href="./index.html" style="color: #000000; font-weight:bold;">JC Savoy</a>
+    </div>
+  </nav>
+  <main class="message-hero">
+    <div class="hero-flourish"></div>
+    <h1>Let's Try That Again</h1>
+    <p>I'm so sorry &mdash; my signup form couldn't finish adding you, and I don't want you to miss out.</p>
+    <p class="reassure">
+      My form screens out junk signups, and now and then it gets a little
+      overzealous and stops a real reader by mistake. If that's you, please
+      email me at
+      <a class="help-mail" href="mailto:jc@jcsavoy.com?subject=Please%20add%20me%20to%20your%20newsletter">jc@jcsavoy.com</a>
+      and I will add you to the newsletter myself. It would be my pleasure.
+    </p>
+    <div class="btn-row">
+      <a href="mailto:jc@jcsavoy.com?subject=Please%20add%20me%20to%20your%20newsletter" class="btn btn-primary">Email Me &amp; I'll Add You</a>
+      <a href="index.html" class="btn">Back to the Homepage</a>
+    </div>
+  </main>
+  <footer>
+    <div class="footer-logo">JC Savoy</div>
+    <p>&copy; 2026 JC Savoy &middot; Escape With Love Publishing</p>
+  </footer>
+   <!-- Visitor Tracker -->
+  <script>
+    // background ping — skipped on JC's own browsers.
+    // Visit any page with ?me to mark this browser as hers; ?notme to undo.
+    var skipTrack = false;
+    try {
+      var q = window.location.search;
+      if (/[?&]me(=|&|$)/.test(q)) localStorage.setItem('jcs-owner', '1');
+      if (/[?&]notme(=|&|$)/.test(q)) localStorage.removeItem('jcs-owner');
+      skipTrack = localStorage.getItem('jcs-owner') === '1';
+    } catch (e) {}
+    if (!skipTrack) fetch('https://n8n.srv1257557.hstgr.cloud/webhook/website-tracker', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ page: window.location.pathname || 'homepage' }),
+      keepalive: true
+    }).catch(() => {});
+  </script>
+</body>
+</html>
