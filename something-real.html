@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en-us">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>Something Real &mdash; Easton's song | JC Savoy</title>
+  <meta name="description" content="Something Real, the song Easton writes for Lacey in JC Savoy's Kingsleys short story A Santa Hat and A Cowboy Song. Listen and read the lyrics."/>
+  <link rel="canonical" href="https://jcsavoy.com/something-real.html"/>
+  <link href="assets/css/style.css" rel="stylesheet"/>
+  <link href="assets/css/premium.css" rel="stylesheet"/>
+  <style>
+    .song-wrap { max-width: 680px; margin: 0 auto; padding: 7.5rem 1.5rem 3rem; }
+    .song-wrap h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem; color: var(--rose-deep);
+      text-align: center; margin-bottom: .3rem; line-height: 1.1;
+    }
+    .song-sub {
+      text-align: center; font-style: italic; color: #8a7f72;
+      font-size: 1.05rem; margin-bottom: 2rem;
+    }
+    .listen-row { text-align: center; margin-bottom: .9rem; }
+    .listen-note {
+      text-align: center; font-size: .92rem; color: #8a7f72;
+      font-style: italic; max-width: 430px; margin: 0 auto 2.75rem;
+      line-height: 1.6;
+    }
+    .lyrics {
+      background: #fbf7f1; border-radius: 14px;
+      padding: 2rem 2.25rem; margin-bottom: 2.5rem;
+      box-shadow: 0 2px 16px rgba(0,0,0,.06);
+    }
+    .lyrics p {
+      font-size: 1.06rem; line-height: 1.85; margin-bottom: 1.3rem;
+      white-space: pre-line;
+    }
+    .lyrics p:last-child { margin-bottom: 0; }
+    .lyrics .chorus { font-style: italic; color: #7a6a5c; }
+    .more {
+      border-top: 1px solid #e8ddd2; padding-top: 2rem; text-align: center;
+    }
+    .more h2 {
+      font-family: 'Playfair Display', serif; font-size: 1.4rem;
+      color: var(--rose-deep); margin: 0 0 .6rem;
+    }
+    .more p { font-size: 1.02rem; line-height: 1.7; margin-bottom: 1.4rem; color: #5d5349; }
+    .btn-row { display: flex; gap: .85rem; flex-wrap: wrap; justify-content: center; }
+  </style>
+ </head>
+ <body class="page-template">
+  <nav id="navbar" style="background-color:#f5f2eb; padding:10px 20px; border-radius:8px; margin-bottom:1rem;">
+    <div class="nav-inner">
+     <a class="nav-logo" href="./index.html" style="color:#000000; font-weight:bold;">JC Savoy</a>
+    </div>
+  </nav>
+
+  <main class="song-wrap">
+    <div class="hero-flourish"></div>
+    <h1>Something Real</h1>
+    <p class="song-sub">Easton's song for Lacey</p>
+
+    <div class="listen-row">
+      <a href="https://suno.com/song/6521425f-3e3a-4c60-b007-120eb0209774" class="btn btn-primary" target="_blank" rel="noopener">Listen to the Song</a>
+    </div>
+    <p class="listen-note">The recording lives over on Suno. If a sign-up box pops up, just close it with the &times; &mdash; you don't need an account to listen.</p>
+
+    <div class="lyrics">
+      <p>I've sung on stages, smiled on cue,
+Tuned my voice to match the view.
+But none of that ever felt true&hellip;
+Not like this.</p>
+      <p>You don't wear glitter, don't fake your cheer,
+You boss around reindeer and volunteer.
+But somehow in all that mess and grace,
+You made this place feel safe.</p>
+      <p class="chorus">So here's my truth in three chords and a line,
+Under garlands and snow, and borrowed time.
+If I get lost in a flurry of lights,
+Let your voice pull me back tonight.
+
+No spotlight, no stage&mdash;just you, just me,
+And something real beneath the tree.</p>
+      <p>You plan each minute, every move's a chart,
+But there's a rhythm hiding in your heart.
+And I caught it, clear as winter air&mdash;
+A melody only we share.</p>
+      <p class="chorus">So here's my truth in three chords and a line,
+Under garlands and snow, and borrowed time.
+If I get lost in a flurry of lights,
+Let your voice pull me back tonight.
+
+No spotlight, no stage&mdash;just you, just me,
+And something real&hellip; beneath the tree.</p>
+    </div>
+
+    <div class="more">
+      <h2>Thank you for reading</h2>
+      <p>Cottonwood Ridge keeps going &mdash; and so does Saddle Ridge Ranch. Next up is <em>Bylines and Boots</em>: a city journalist, a grumpy ranch manager, and one scavenger hunt neither of them wanted.</p>
+      <div class="btn-row">
+        <a href="bylines-and-boots-book-page.html" class="btn btn-primary">Bylines and Boots</a>
+        <a href="index.html#newsletter" class="btn">Join my newsletter</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-logo">JC Savoy</div>
+    <p>&copy; 2026 JC Savoy &middot; Escape With Love Publishing</p>
+  </footer>
+
+  <!-- Visitor Tracker -->
+  <script>
+    var skipTrack = false;
+    try {
+      var q = window.location.search;
+      if (/[?&]me(=|&|$)/.test(q)) localStorage.setItem('jcs-owner', '1');
+      if (/[?&]notme(=|&|$)/.test(q)) localStorage.removeItem('jcs-owner');
+      skipTrack = localStorage.getItem('jcs-owner') === '1';
+    } catch (e) {}
+    if (!skipTrack) fetch('https://n8n.srv1257557.hstgr.cloud/webhook/website-tracker', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ page: window.location.pathname || 'homepage' }),
+      keepalive: true
+    }).catch(() => {});
+  </script>
+</body>
+</html>
