@@ -246,3 +246,26 @@ footer {
   border-radius: 0 !important;
   box-shadow: none !important;
 }
+
+/* === PHONE HOMEPAGE: MENU + HERO (2026-12-23) ===
+   The menu links carry inline display:flex, so the theme's hamburger never
+   takes over and the row ran off the right edge. Stack name over links instead.
+   The hero is a flex row, which squeezed the banner to a thumbnail on phones. */
+@media (max-width: 768px) {
+  #navbar .nav-inner { flex-direction: column; gap: 0.3rem; padding: 0; }
+  #navbar .nav-logo { white-space: nowrap; }
+  #navbar .nav-links { flex-wrap: wrap; justify-content: center; gap: 2px 16px !important; }
+  #navbar .nav-links a { white-space: nowrap; }
+  #navbar .mobile-toggle { display: none; }
+
+  section.hero {
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: 0;
+    padding: 7.5rem 1.25rem 3rem !important;
+  }
+  section.hero .premium-banner { width: 100%; margin: 0 0 2rem !important; }
+  section.hero .premium-banner img { width: 100%; height: auto; }
+  /* Its image is hidden on the homepage, leaving only an empty gap. */
+  section.hero .series-icon { display: none; }
+}
