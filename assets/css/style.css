@@ -2,3 +2,20 @@
 /* === Readable content-link colors (fix: theme painted resting links with the gold/red hover variable; site bg is cream in all schemes, so use a dark rose everywhere; nav links excluded) === */
 .content__entry a:not(.btn):not([type=button]):not([type=submit]):not(button):not(.post__toc a):not(.gallery__item a):not(.nav-logo):not(.nav-links a),.bio__desc a{color:#9a3d4c!important;text-decoration-color:#c98f99!important}
 .content__entry a:not(.btn):not([type=button]):not([type=submit]):not(button):not(.post__toc a):not(.gallery__item a):not(.nav-logo):not(.nav-links a):hover,.content__entry a:not(.btn):not([type=button]):not([type=submit]):not(button):not(.post__toc a):not(.gallery__item a):not(.nav-logo):not(.nav-links a):active,.bio__desc a:hover,.bio__desc a:active{color:#7d2f3c!important;text-decoration-color:#9a3d4c!important}
+/* === PHONE LAYOUT, ALL PAGES (2026-12-23) ===
+   Menu links carry inline display:flex, so the hamburger never took over and the row ran off the right edge: stack name over links.
+   The menu bar is fixed, so page titles need room below it. The hero is a flex row, which squeezed series banners to a sliver. */
+@media (max-width:768px){
+#navbar .nav-inner{flex-direction:column;gap:.3rem;padding:0}
+#navbar .nav-logo{white-space:nowrap}
+#navbar .nav-links{flex-wrap:wrap;justify-content:center;gap:2px 16px!important}
+#navbar .nav-links a{white-space:nowrap}
+#navbar .mobile-toggle{display:none}
+section.hero{flex-direction:column;justify-content:flex-start;min-height:0;padding:7.5rem 1.25rem 3rem!important}
+section.hero .premium-banner{width:100%;margin:0 0 2rem!important}
+section.hero .premium-banner img{width:100%;height:auto}
+.char-page .char-hero{padding-top:7.5rem!important}
+main.message-hero{padding-top:7.5rem}
+#navbar + section.about{padding-top:7.5rem!important}
+}
+@media (max-width:360px){#navbar .nav-links{gap:2px 10px!important}#navbar .nav-links a{font-size:.82rem;letter-spacing:0}}
