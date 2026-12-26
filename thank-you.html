@@ -69,5 +69,16 @@
       keepalive: true
     }).catch(() => {});
   </script>
+  <!-- Newsletter signup signal for the Meta pixel. Waits 2 seconds to screen out bots; once per visit, so a refresh isn't counted twice. -->
+  <script>
+    setTimeout(function () {
+      if (!window.fbq) return;
+      try {
+        if (sessionStorage.getItem('jcs-lead')) return;
+        sessionStorage.setItem('jcs-lead', '1');
+      } catch (e) {}
+      fbq('track', 'Lead', { content_name: 'Newsletter signup' });
+    }, 2000);
+  </script>
 </body>
 </html>
