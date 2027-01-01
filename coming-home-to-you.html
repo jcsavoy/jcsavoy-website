@@ -130,6 +130,10 @@ And I won't make you wait</p>
   <!-- Visitor Tracker -->
   <script>
     var skipTrack = false;
+    // Only count visits to the real site. A page opened straight from the
+    // folder (file://) reports its whole disk path as the page name, and the
+    // ?me opt-out can't reach it because localStorage is per-origin.
+    if (location.protocol.indexOf('http') !== 0) skipTrack = true;
     try {
       var q = window.location.search;
       if (/[?&]me(=|&|$)/.test(q)) localStorage.setItem('jcs-owner', '1');
